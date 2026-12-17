@@ -2,8 +2,7 @@
 
 This repository contains Docker Compose setups for managing self-hosted media services including:
 
-- **Plex** – media streaming server
-- **Jellyfin** – open-source media server alternative to Plex
+- **Jellyfin** – open-source media server
 - **Navidrome** – lightweight self-hosted music server
 - **Nginx Proxy Manager (NPM)** – reverse proxy with SSL support and admin UI
 
@@ -74,7 +73,6 @@ You can expose services to the internet using [DuckDNS](https://www.duckdns.org/
 
 | Service   | External Port | Internal Port | Description           |
 |-----------|---------------|---------------|-----------------------|
-| Plex      | 32400         | 32400         | Web interface / TV    |
 | Jellyfin  | 8096          | 8096          | Web interface / API   |
 | Navidrome | 4533          | 4533          | Web and API access    |
 | NPM UI    | 81            | 81            | Nginx Manager UI      |
@@ -84,7 +82,7 @@ You can expose services to the internet using [DuckDNS](https://www.duckdns.org/
 
 ## 🔒 Security & Secrets
 
-All secrets (e.g., API keys, Plex claims) are stored in `.env` files.
+All secrets (e.g., API keys) are stored in `.env` files.
 
 To avoid leaking them:
 
@@ -116,7 +114,7 @@ Feel free to fork and adapt this stack for your own needs. PRs welcome for impro
 
 ## 📃 License
 
-> ⚠️ **Note:** Each individual service (e.g., Jellyfin, Plex, Navidrome, Nginx Proxy Manager) is a separate project and is governed by its own license. Refer to their official documentation or GitHub repositories for detailed licensing information.
+> ⚠️ **Note:** Each individual service (e.g., Jellyfin, Navidrome, Nginx Proxy Manager) is a separate project and is governed by its own license. Refer to their official documentation or GitHub repositories for detailed licensing information.
 
 ---
 ## 🎧 Why Self-Hosted Media?
