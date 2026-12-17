@@ -22,11 +22,9 @@ servers/
 │   ├── docker-compose.yaml
 │   └── .env
 ├── nginx-proxy-manager/
-│   ├── docker-compose.yaml
-│   └── .env
-└── plex/
     ├── docker-compose.yaml
     └── .env
+
 ```
 
 ---
